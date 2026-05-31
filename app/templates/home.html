@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FastAPI on Ruscker</title>
+    <style>
+        body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+               margin: 3rem auto; max-width: 40rem; padding: 0 1.25rem;
+               color: #1d2733; line-height: 1.5; }
+        .mark { display: block; margin-bottom: 1.5rem; }
+        h1 { font-size: 1.6rem; margin: 0 0 .5rem; }
+        .dt { font-variant-numeric: tabular-nums; font-weight: 600; color: #0f6e56; }
+        a { color: #0f6e56; }
+        footer { margin-top: 2rem; font-size: .85rem; color: #6b7785; }
+    </style>
+</head>
+<body>
+    <svg class="mark" viewBox="0 0 80 80" width="48" height="48" aria-hidden="true">
+        <polygon points="14,52 40,40 66,52 40,64" fill="#0F6E56"/>
+        <polygon points="14,40 40,28 66,40 40,52" fill="#1D9E75"/>
+        <polygon points="14,28 40,16 66,28 40,40" fill="#5DCAA5"/>
+    </svg>
+    <h1>FastAPI on Ruscker</h1>
+    <p>A minimal stateless HTTP API served behind the Ruscker proxy.</p>
+    <p>The current date and time is: <span id="datetime" class="dt"></span></p>
+
+    <p><a href="{{ url_for('about') }}">About</a> ·
+       <a href="docs">API docs</a></p>
+
+    <footer>Served by Ruscker — container portal &amp; load balancer.</footer>
+
+    <script src="{{ url_for('static', path='index.js') }}"></script>
+</body>
+</html>
